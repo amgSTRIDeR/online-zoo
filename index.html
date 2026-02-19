@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./assets/icons/panda_icon.svg" type="image/x-icon">
+    <title>Pet Story Online</title>
+<script defer src="stylesheets_main_scss.js"></script><script defer src="index.js"></script></head>
+
+<body>
+    <header class="header">
+        <div class="header__image">
+            <div class="header__navline">
+                <div class="container">
+                    <ul class="nav">
+                        <li class="nav_logo">
+                            <a href="./index.html">
+                                <h1 class="logo_text">PetStory<br>online</h1>
+                            </a>
+                        </li>
+                        <li class="nav_item"><a class="active disabled" href="./index.html">About</a></li>
+                        <li class="nav_item"><a href="#">Map</a></li>
+                        <li class="nav_item"><a href="#">Zoos</a></li>
+                        <li class="nav_item"><a href="./donate.html">Donate</a></li>
+                        <li class="nav_item"><a href="#">Contact us</a></li>
+                        <li class="nav_item"><a
+                                href="https://www.figma.com/file/jfEFwkXVj1WRq7sUHDr8os/PetStory-online?node-id=0%3A1">Designed
+                                by
+                                &copy;</a>
+                        </li>
+                        <li class="menu_button"><span></span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container header_container">
+                <div class="header__watchOnline">
+                    <h2 class="header__watchOnline_text">watch your <span>favorite</span> animal online</h2>
+                    <button class="header__watchOnline_button semicircleButton">watch online</button>
+                </div>
+            </div>
+        </div>
+        <ul class="burger_nav menu_hide">
+            <li class="burger_logo">
+                <a href="./index.html">
+                    <h1 class="burger_logo_text">PetStory<br>online</h1>
+                </a>
+            </li>
+            <li class="burger_item"><a class="active disabled" href="./index.html">About</a></li>
+            <li class="burger_item"><a href="#">Map</a></li>
+            <li class="burger_item"><a href="#">Zoos</a></li>
+            <li class="burger_item"><a href="./donate.html">Donate</a></li>
+            <li class="burger_item"><a href="#">Contact us</a></li>
+            <li class="burger_item"><a
+                    href="https://www.figma.com/file/jfEFwkXVj1WRq7sUHDr8os/PetStory-online?node-id=0%3A1">Designed
+                    by
+                    &copy;</a>
+            </li>
+            <li class="burger_close"></li>
+        </ul>
+    </header>
+    <div class="backstage">
+        <div class="backstage_flower"></div>
+        <div class="container">
+            <div class="backstage__content">
+                <div class="backstage__content_img"></div>
+                <div class="backstage__content_text">
+                    <h2 class="h2-text backstage_header">The Backstage of the Wilderness World.</h2>
+                    <p class="body-text">The site was founded on the basis of a volunteer movement to protect and care
+                        for animals.</p>
+                    <h3 class="subtitle-text">How it works</h3>
+                    <p class="body-text">The main goal is to help the animals, as well as the nature reserves and zoos
+                        where they are kept. We are currently working on video projects targeting pandas in China,
+                        eagles on an island near Los Angeles, alligators in Florida and gorillas in the Congo. These
+                        have a total of more than 1,500 mammals and reptiles</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="pets">
+        <div class="pets_leftFlower"></div>
+        <div class="pets_rightFlower"></div>
+        <div class="container">
+            <div class="pets_wrapper">
+                <div class="pets__animals first">
+                </div>
+            </div>
+            <div class="pets_button semicircleButton">choose your favorite</div>
+            <button class="pets_arrowLeft circleButtonLeft"></button>
+            <button class="pets_arrowRight circleButtonRight"></button>
+        </div>
+    </div>
+    <section class="pickAndFeed">
+        <div class="container">
+            <div class="pickAndFeed__wrapper">
+                <h2 class="pickAndFeed__wrapper_header">Pick and feed a friend</h2>
+                <p class="pickAndFeed__wrapper_paragraph1">We know the animals bring you joy, and in these
+                    extraordinary times, we’re glad.</p>
+                <p class="pickAndFeed__wrapper_paragraph2">During a time when the COVID-19 epidemic is touching
+                    all of our lives, we’re proud and glad that people around the world find joy in PetStory.
+                </p>
+                <p class="pickAndFeed__wrapper_paragraph3">Even though the zoo has reopened, we need you now
+                    more than ever to help us deal with these problems. Please consider a gift to our <a
+                        href="./donate.html">Emergency Support Fund</a>&nbsp.</p>
+                <h3>How it works</h3>
+                <div class="pickAndFeed__cardsWrapper">
+                    <div class="pickAndFeed__cardsWrapper_card1">
+                        <div class="card card1"></div>
+                        <p>Pay with card</p>
+                    </div>
+                    <div class="cardsArrow cardsArrow_left"></div>
+                    <div class="pickAndFeed__cardsWrapper_card2">
+                        <div class="card card2"></div>
+                        <p>Payment goes to the zoo</p>
+                    </div>
+                    <div class="cardsArrow cardsArrow_right"></div>
+                    <div class="pickAndFeed__cardsWrapper_card3">
+                        <div class="card card3"></div>
+                        <p>Your favourite animal gets delicious dish</p>
+                    </div>
+                </div>
+                <button class="pickAndFeed__button semicircleButton">feed a friend now</button>
+            </div>
+    </section>
+    <section class="testimonials">
+        <h3 class="testimonials_header">Testimonials</h3>
+        <div class="container">
+            <div class="testimonials__wrapper">
+                <!-- <div class="testimonials__card">
+                    <div class="testimonials__card_header">
+                        <div class="reviewerAvatar"></div>
+                        <div class="reviewerInformation">
+                            <p class="reviewerName">Michael John</p>
+                            <p class="review_timeAndLocation">Local Austria<span>&#8226;</span>Today</p>
+                        </div>
+                    </div>
+                    <p class="testimonial__card_text">The best online zoo I’ve met. My son delighted very much
+                        ljves to watch gouillas. Online zoo is one jf the ways to instill a love for animals.The
+                        best online zoo I’ve met. My son delighted very much ljves to watch gouillas. Online zoo
+                        is one jf the ways to instill a love for animals.
+                    </p>
+                </div>
+                <div class="testimonials__card">
+                    <div class="testimonials__card_header">
+                        <div class="reviewerAvatar"></div>
+                        <div class="reviewerInformation">
+                            <p class="reviewerName">Oskar Samborsky</p>
+                            <p class="review_timeAndLocation">Local Austria &#8226; Yesterday</p>
+                        </div>
+                    </div>
+                    <p class="testimonial__card_text">Online zoo is one jf the ways to instill a love for
+                        animals.The best online zoo I’ve met. My son delighted very much ljves to watch gouillas.
+                        Online zoo is one jf the ways to instill a love for animals.The best online zoo I’ve met. My
+                        son delighted very much ljves to watch gouillas.
+                    </p>
+                </div>
+                <div class="testimonials__card">
+                    <div class="testimonials__card_header">
+                        <div class="reviewerAvatar"></div>
+                        <div class="reviewerInformation">
+                            <p class="reviewerName">Fredericka Michelin</p>
+                            <p class="review_timeAndLocation">Local Austria &#8226; Yesterday</p>
+                        </div>
+                    </div>
+                    <p class="testimonial__card_text">The best online zoo I’ve met. My son delighted very much ljves
+                        to watch gouillas. Online zoo is one jf the ways to instill a love for animals.The best
+                        online zoo I’ve met. My son delighted very much ljves to watch gouillas. Online zoo is one
+                        jf the ways to instill a love for animals.
+                    </p>
+                </div>
+                <div class="testimonials__card">
+                    <div class="testimonials__card_header">
+                        <div class="reviewerAvatar"></div>
+                        <div class="reviewerInformation">
+                            <p class="reviewerName">Mila Riksha</p>
+                            <p class="review_timeAndLocation">Local Austria &#8226; Yesterday</p>
+                        </div>
+                    </div>
+                    <p class="testimonial__card_text">My son delighted very much ljves to watch gouillas. Online zoo
+                        is one jf the ways to instill a love for animals.The best online zoo I’ve met. My son
+                        delighted very much ljves to watch gouillas. Online zoo is one jf the ways to instill a love
+                        for animals.The best online zoo I’ve met. My son delighted very much ljves to watch
+                        gouillas. Online zoo is one jf the ways to instill a love for animals.The best online zoo
+                        I’ve met. My son delighted very much ljves to watch gouillas.
+                    </p>
+                </div> -->
+            </div>
+            <input class="testimonials_input" type="range" name="feedback" id="feedback" min="1" max="8" step="1"
+                value="6">
+            <button class="button feedback_button">leave feedback</button>
+        </div>
+        <div class="testimonialsLeaf"></div>
+        <div class="testimonials_popup hide">
+            <div class="popup_close"></div>
+        </div>
+        </div>
+        <div class="testimonials_cover hide"></div>
+    </section>
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="nav_logo footer_logo">
+                <a href="./index.html">
+                    <h2 class="logo_text  footer_logo_text">PetStory online</h2>
+                </a>
+            </div>
+            <button class="button footer_button" onclick="location.href='./donate.html';">donate for
+                volunteers</button>
+            <nav class="media">
+                <ul class="media__wrapper">
+                    <li><a href="https://www.facebook.com/" class="facebookLink"><span class="media_img"></span><span
+                                class="media_text">facebook</span></a></li>
+                    <li><a href="https://twitter.com" class="twitterLink"><span class="media_img"></span><span
+                                class="media_text">twitter</span></a></li>
+                    <li><a href="https://www.instagram.com/" class="instagramLink"><span class="media_img"></span><span
+                                class="media_text">instagram</span></a></li>
+                    <li><a href="https://www.youtube.com/" class="youtubeLink"><span class="media_img"></span><span
+                                class="media_text">you tube</span></a></li>
+                </ul>
+            </nav>
+            <ul class="footer__nav">
+                <li class="footer__nav_about"><a class="active disabled" href="./index.html">About</a></li>
+                <li class="footer__nav_map"><a href="#">Map</a></li>
+                <li class="footer__nav_zoos"><a href="#">Zoos</a></li>
+                <li class="footer__nav_contacts"><a href="#">Contact us</a></li>
+            </ul>
+            <form class="subscribe">
+                <h3 class="subscribe_header">Subscribe to our news</h3>
+                <div class="subscribe__wrapper">
+                    <input class="subscribe__wrapper_input" type="email" name="subscribe" id="subscribe"
+                        placeholder="Enter your email" required>
+                    <button class="subscribe__wrapper_button submit_button">Submit</button>
+                </div>
+            </form>
+            <div class="footer__copyright">
+                <a href="https://www.figma.com/file/jfEFwkXVj1WRq7sUHDr8os/PetStory-online?node-id=0%3A1"
+                    class="footer__copyright_author">Designed by Alisa Samborskaya</a>
+                <a href="https://rs.school/js/" class="footer__copyright_text">©RSSchool & ©Yem Digital 2021</a>
+            </div>
+        </div>
+    </footer>
+    <!-- <script src="./dist/index.js"></script> -->
+</body>
+
+</html>
