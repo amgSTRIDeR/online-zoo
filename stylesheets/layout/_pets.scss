@@ -1,0 +1,854 @@
+.pets_wrapper {
+    width: 100%;
+    overflow: hidden;
+
+    // @include small-desktop {
+    //     height: calc(11.833vw + 682.67px);
+    // }
+
+    // @include tablet {
+    //     height: calc(92.500vw + 1092.00px);
+    // }
+
+    @include mobile {
+        height: calc(92.500vw + 1092.00px);
+    }
+}
+
+.pets {
+    position: relative;
+
+    height: 1106px;
+
+    overflow: hidden;
+
+    @include small-desktop {
+        height: calc(5.167vw + 1023.33px);
+    }
+
+    @include tablet {
+        height: calc(29.167vw + 783.33px);
+    }
+
+    @include mobile {
+        height: calc(140.000vw + 1074.00px);
+    }
+}
+
+.pets_arrowLeft {
+    position: absolute;
+
+    top: 403px;
+    left: calc(49.949vw - 660.19px);
+
+    @media (min-width: 1500px) and (max-width: 1599px) {
+        top: calc(-11.111vw + 580.67px);
+        left: calc(43.000vw - 549.00px);
+    }
+
+    @media (min-width: 1000px) and (max-width: 1499px) {
+        top: calc(9.018vw + 278.82px);
+        left: calc(-51.503vw + 868.03px);
+    }
+
+    // @include small-desktop {
+    // left: calc(-35.667vw + 709.67px);
+    // }
+
+    @include tablet {
+        top: calc(8.333vw + 289.67px);
+        left: calc(30.833vw + 44.67px);
+    }
+
+    @include mobile {
+        display: none;
+    }
+}
+
+.pets_arrowRight {
+    position: absolute;
+
+    top: 403px;
+    left: calc(49.949vw + 599.81px);
+
+
+    @media (min-width: 1500px) and (max-width: 1599px) {
+        top: calc(-11.111vw + 580.67px);
+    }
+
+    @media (min-width: 1000px) and (max-width: 1499px) {
+        top: calc(9.018vw + 278.82px);
+    }
+
+    @include small-desktop {
+        left: calc(135.500vw - 769.00px);
+    }
+
+    @include tablet {
+        top: calc(8.333vw + 289.67px);
+        left: calc(70.000vw - 114.00px);
+    }
+
+    @include mobile {
+        display: none;
+    }
+}
+
+.pets_leftFlower {
+    position: absolute;
+    bottom: 0;
+    left: -588px;
+    z-index: 3;
+
+    width: 880px;
+    height: 460px;
+
+    background-image: url("#{$base-url}/images/palm_foto.png");
+    background-size: cover;
+
+    @media (min-width: 1400px) and (max-width: 1599px) {
+        left: calc(6.533vw - 691.46px);
+    }
+
+    @media (min-width: 1000px) and (max-width: 1399px) {
+        left: calc(-101.253vw + 816.53px);
+    }
+
+    @include small-desktop {
+        // left: calc(-66.000vw + 468.00px);
+
+        width: calc(82.333vw - 437.33px);
+        height: calc(43.000vw - 228.00px);
+    }
+
+    @include tablet {
+        left: calc(16.944vw - 361.44px);
+
+        width: 385px;
+        height: 202px;
+    }
+
+    @include mobile {
+        left: calc(-54.063vw + 93.00px);
+
+        width: calc(77.188vw - 109.00px);
+        height: calc(40.625vw - 58.00px);
+    }
+
+}
+
+.pets_rightFlower {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 3;
+
+    width: 368px;
+    height: 275px;
+
+    background-image: url("#{$base-url}/images/strelitzia_1.png");
+    background-size: cover;
+
+    @media (min-width: 1500px) and (max-width: 1599px) {
+        right: calc(50.505vw - 807.58px);
+    }
+
+    @media (min-width: 1000px) and (max-width: 1499px) {
+        right: calc(-10.020vw + 100.20px);
+    }
+
+    @include small-desktop {
+        width: calc(21.167vw + 29.33px);
+        height: calc(15.833vw + 21.67px);
+    }
+
+    @include tablet {
+        width: calc(18.333vw + 57.67px);
+        height: calc(13.611vw + 43.89px);
+    }
+
+    @include mobile {
+        right: calc(3.750vw - 24.00px);
+        bottom: calc(1.250vw - 8.00px);
+
+        width: calc(28.125vw - 5.00px);
+        height: calc(18.750vw + 11.00px);
+    }
+}
+
+.pets__animals {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 20px 30px;
+
+    width: 3534px;
+    height: 872px;
+
+    @media (min-width: 1600px) {
+        right: 1187px;
+    }
+
+    @media (min-width: 1500px) and (max-width: 1599px) {
+        grid-gap: calc(-72.727vw + 1182.91px) 29px;
+        min-height: 900px;
+    }
+
+    @media (min-width: 1000px) and (max-width: 1499px) {
+        grid-gap: 92px 29px;
+        height: calc(19.840vw + 602.60px);
+    }
+
+    @include small-desktop {
+        // width: calc(36.167vw + 579.33px);
+        width: calc(109.667vw + 1779.33px);
+        right: calc(36.500vw + 603.00px);
+        // height: calc(11.833vw + 682.67px);
+    }
+
+    @include tablet {
+        // grid-template-columns: 1fr 1fr;
+        // grid-template-areas:
+        //     "one two"
+        //     "three four";
+        // width: calc(94.722vw - 6.22px);
+        width: calc(22.222vw + 2653.78px);
+        right: calc(6.944vw + 898.56px);
+        height: calc(12.500vw + 676.00px);
+
+        grid-gap: 92px 29px;
+    }
+
+    @media (min-width: 640px) and (max-width: 670px) {
+        width: calc(153.333vw + 2074.67px);
+        right: calc(6.667vw + 585.33px);
+    }
+
+    @include mobile {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        // grid-template-areas:
+        //     "1"
+        //     "2"
+        //     "3"
+        //     "4";
+
+        // width: calc(98.438vw - 30.00px);
+        // height: calc(80.938vw + 1129.00px);
+
+        width: calc(100.000vw + 173.00px);
+        height: calc(78.438vw + 1498.00px);
+
+        grid-gap: 20px 0;
+    }
+}
+
+// .pandas {
+//     @media (min-width: 1600px) {
+//         grid-area: one;
+//     }
+
+//     @include small-desktop {
+//         grid-area: one;
+//     }
+
+//     @include tablet {
+//         grid-area: one;
+//     }
+
+//     @include mobile {
+//         grid-area: one;
+//     }
+// }
+
+// .eagles {
+//     @media (min-width: 1600px) {
+//         grid-area: two;
+//     }
+
+//     @include small-desktop {
+//         grid-area: two;
+//     }
+
+//     @include tablet {
+//         grid-area: two;
+//     }
+
+//     @include mobile {
+//         grid-area: two;
+//     }
+// }
+
+// .gorillas {
+
+//     @media (min-width: 1600px) {
+//         grid-area: three;
+//     }
+
+//     @include small-desktop {
+//         grid-area: four;
+//     }
+
+//     @include tablet {
+//         grid-area: three;
+//     }
+
+//     @include mobile {
+//         grid-area: three;
+//     }
+// }
+
+// .sloth {
+//     @media (min-width: 1600px) {
+//         grid-area: four;
+//     }
+
+//     @include small-desktop {
+//         display: none;
+//     }
+
+//     @include tablet {
+//         display: none;
+//     }
+
+//     @include mobile {
+//         display: none;
+//     }
+// }
+
+// .cheetahs {
+//     @media (min-width: 1600px) {
+//         grid-area: five;
+//     }
+
+//     @include small-desktop {
+//         grid-area: three;
+//     }
+
+//     @include tablet {
+//         display: none;
+//     }
+
+//     @include mobile {
+//         display: none;
+//     }
+// }
+
+// .penguins {
+//     @media (min-width: 1600px) {
+//         grid-area: six;
+//     }
+
+//     @include small-desktop {
+//         grid-area: six;
+//     }
+
+//     @include tablet {
+//         display: none;
+//     }
+
+//     @include mobile {
+//         display: none;
+//     }
+// }
+
+// .alligator {
+//     @media (min-width: 1600px) {
+//         display: none;
+//     }
+
+//     @include small-desktop {
+//         grid-area: five;
+//     }
+
+//     @include tablet {
+//         grid-area: four;
+//     }
+
+//     @include mobile {
+//         grid-area: four;
+//    
+
+.animal {
+    position: relative;
+}
+
+.animal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 5px;
+    padding: 1px;
+    background: $orange_2;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.animal_image {
+    width: 100%;
+    height: 366px;
+
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-size: cover;
+
+    cursor: pointer;
+    transition: all 0.6s ease-in-out;
+
+    @include small-desktop {
+        height: calc(12.000vw + 174.00px);
+    }
+
+    @include tablet {
+        height: calc(2.500vw + 269.00px);
+    }
+
+    @include mobile {
+        height: calc(25.313vw + 204.00px);
+        background-position: center center;
+    }
+}
+
+.animal_image::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #00000000;
+    border-radius: 5px;
+}
+
+.animal_image:hover {
+    transform: scale(1.03);
+    transition: all 1s ease-in-out;
+
+    border-radius: 5px;
+}
+
+.animal_image:hover+.animal_wrapper {
+    top: -370px;
+
+
+    @include small-desktop {
+        top: calc(-12.667vw - 167.33px);
+    }
+
+    @include tablet {
+        top: calc(-2.500vw - 269.00px);
+    }
+
+    @include mobile {
+        top: calc(0.938vw - 291.00px);
+    }
+
+    color: #FFFFFF;
+
+    transition: all 1s ease-in-out;
+
+
+}
+
+.animal_image:hover::after {
+    background-color: #00000066;
+
+}
+
+.animal:hover::before {
+    background: none;
+}
+
+.animal_wrapper {
+    position: relative;
+    top: 0px;
+
+    padding-top: 8px;
+    // height: 60px;
+
+    pointer-events: none;
+
+    transition: all 1s ease-in-out;
+
+    @include tablet {
+        padding-top: calc(0.556vw + 2.44px);
+    }
+
+    @include mobile {
+        padding-top: calc(0.625vw + 4.00px);
+    }
+}
+
+.pandas .animal_image {
+    background-image: url("#{$base-url}/images/GiantPandas_desc.png");
+}
+
+.eagles .animal_image {
+    background-image: url("#{$base-url}/images/eagles_desc.png");
+}
+
+.gorillas .animal_image {
+    background-image: url("#{$base-url}/images/gorillas_desc.png");
+}
+
+.sloth .animal_image {
+    background-image: url("#{$base-url}/images/sloth_desc.png");
+}
+
+.cheetahs .animal_image {
+    background-image: url("#{$base-url}/images/cheetahs_desc.png");
+}
+
+.penguins .animal_image {
+    background-image: url("#{$base-url}/images/penguin_desc.png");
+}
+
+.alligator .animal_image {
+    background-image: url("#{$base-url}/images/alligator_small_desktop.png");
+}
+
+.arcticFoxes .animal_image {
+    background-image: url("#{$base-url}/images/arcticFoxes.jpg");
+}
+
+.binturong .animal_image {
+    background-image: url("#{$base-url}/images/binturong.jpg");
+}
+
+.goldfinch .animal_image {
+    background-image: url("#{$base-url}/images/goldfinch.jpeg");
+}
+
+.animal_description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 16px;
+    margin-right: 12px;
+
+    @include tablet {
+        margin-left: 12px;
+        margin-right: 8px;
+    }
+
+    @include mobile {
+        margin-left: calc(1.250vw + 8.00px);
+        margin-right: calc(1.563vw + 2.00px);
+    }
+
+}
+
+.animal_name {
+    @include btn-text;
+
+    text-transform: uppercase;
+
+    @include tablet {
+        font-size: calc(1.000vw + 6.00px);
+    }
+
+    @include mobile {
+        font-size: 12.47px;
+    }
+}
+
+.animal_location {
+    @include smallParagraph-text;
+
+    @include tablet {
+        font-size: calc(0.919vw + 5.81px);
+    }
+
+    @include mobile {
+        font-size: 11.69px;
+    }
+}
+
+.pandas .animal_food,
+.sloth .animal_food,
+.goldfinch .animal_food,
+.gorillas .animal_food {
+    width: 33px;
+    height: 37px;
+
+    background-image: url("#{$base-url}/icons/banana-bamboo_icon.png");
+    background-size: cover;
+
+    @include tablet {
+        width: calc(2.222vw + 10.78px);
+        height: calc(2.222vw + 14.78px);
+    }
+
+    @include mobile {
+        width: 25.7px;
+        height: 28.8px;
+    }
+}
+
+.eagles .animal_food,
+.cheetahs .animal_food,
+.penguins .animal_food,
+.alligator .animal_food,
+.arcticFoxes .animal_food,
+.binturong .animal_food {
+    width: 48px;
+    height: 38px;
+
+    background-image: url("#{$base-url}/icons/meet-fish_icon.png");
+    background-size: cover;
+
+    @include tablet {
+        width: calc(2.944vw + 18.56px);
+        height: calc(2.333vw + 14.67px);
+    }
+
+    @include mobile {
+        width: 37.4px;
+        height: 29.6px;
+    }
+}
+
+.pets_button {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+
+
+    @include tablet {
+        margin-top: calc(5.556vw + 24.44px);
+    }
+
+    @include mobile {
+        margin-top: calc(18.750vw - 40.00px);
+    }
+}
+
+.move_left {
+    right: 2375px;
+
+
+    @include small-desktop {
+        // right: 646px;
+        right: calc(73.000vw + 1207.00px);
+    }
+
+
+    @include tablet {
+        right: calc(14.444vw + 1792.56px);
+    }
+
+    @media (min-width: 640px) and (max-width: 670px) {
+        right: calc(66.667vw + 824.33px);
+    }
+
+}
+
+.move_right {
+    right: 0;
+}
+
+.area_a1 {
+    grid-area: a1;
+}
+
+.area_a2 {
+    grid-area: a2;
+}
+
+.area_a3 {
+    grid-area: a3;
+}
+
+.area_b1 {
+    grid-area: b1;
+}
+
+.area_b2 {
+    grid-area: b2;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_b3 {
+    grid-area: b3;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c1 {
+    grid-area: c1;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c2 {
+    grid-area: c2;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c3 {
+    grid-area: c3;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_a4 {
+    grid-area: a4;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_a5 {
+    grid-area: a5;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_a6 {
+    grid-area: a6;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_b4 {
+    grid-area: b4;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_b5 {
+    grid-area: b5;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_b6 {
+    grid-area: b6;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c4 {
+    grid-area: c4;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c5 {
+    grid-area: c5;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+.area_c6 {
+    grid-area: c6;
+
+    // @include mobile {
+    //     display: none;
+    // }
+}
+
+
+.first {
+    grid-template-areas:
+        "a1 a2 a3 b1 b2 b3 c1 c2 c3"
+        "a4 a5 a6 b4 b5 b6 c4 c5 c6";
+
+    @media (min-width: 640px) and (max-width: 670px) {
+        grid-template-areas:
+            "a1 a2 b1 b2 c1 c2"
+            "a4 a5 b4 b5 c4 c5";
+    }
+
+    @include mobile {
+        grid-template-areas:
+            "b1"
+            "b2"
+            "b3"
+            "b4";
+    }
+}
+
+.second {
+    grid-template-areas:
+        "b1 b2 b3 c1 c2 c3 a1 a2 a3"
+        "b4 b5 b6 c4 c5 c6 a4 a5 a6";
+
+    @media (min-width: 640px) and (max-width: 670px) {
+        grid-template-areas:
+            "b1 b2 c1 c2 a1 a2"
+            "b4 b5 c4 c5 a4 a5";
+    }
+
+    @include mobile {
+        grid-template-areas:
+            "c1"
+            "c2"
+            "c3"
+            "c4";
+    }
+}
+
+.third {
+    grid-template-areas:
+        "c1 c2 c3 a1 a2 a3 b1 b2 b3"
+        "c4 c5 c6 a4 a5 a6 b4 b5 b6";
+
+    @media (min-width: 640px) and (max-width: 670px) {
+        grid-template-areas:
+            "c1 c2 a1 a2 b1 b2"
+            "c4 c5 a4 a5 b4 b5";
+    }
+
+    @include mobile {
+        grid-template-areas:
+            "a1"
+            "a2"
+            "a3"
+            "a4";
+    }
+}
+
+.transitionOn {
+    transition: all 1s;
+}
+
+div .disabled_button {
+    display: none;
+}
+
+.freeOfArea {
+    display: none;
+}

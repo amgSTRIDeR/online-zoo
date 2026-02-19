@@ -1,0 +1,213 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+.button {
+    @include btn-text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 298px;
+    height: 54px;
+
+    text-transform: uppercase;
+
+    background: $orange;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background: #E47209;
+    }
+
+    &:active {
+        background: $green;
+    }
+
+    &:disabled {
+        background: $gray;
+    }
+}
+
+.semicircleButton {
+    @include btn-text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 298px;
+    height: 54px;
+
+    text-transform: uppercase;
+
+    background: $orange;
+    color: #FFFFFF;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background: #E47209;
+    }
+
+    &:active {
+        background: $green;
+    }
+
+    &:disabled {
+        background: $gray;
+    }
+}
+
+.circleButtonLeft,
+.circleButtonRight {
+    width: 62px;
+    height: 62px;
+
+    background-repeat: no-repeat;
+    background-position: center center;
+    color: #FFFFFF;
+    border-radius: 62px;
+    border: none;
+    cursor: pointer;
+}
+
+.circleButtonLeft {
+    background-image: url("#{$base-url}/icons/arrowLeft.png"),
+    $orange;
+    &:hover {
+        background: url("#{$base-url}/icons/arrowLeft.png"),
+        #E47209;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+
+    &:active {
+        background: url("#{$base-url}/icons/arrowLeft.png"),
+        $green;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+}
+
+.circleButtonRight {
+    background-image: url("#{$base-url}/icons/arrowRight.png"),
+    $orange;
+    &:hover {
+        background: url("#{$base-url}/icons/arrowRight.png"),
+        #E47209;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+
+    &:active {
+        background: url("#{$base-url}/icons/arrowRight.png"),
+        $green;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+}
+
+.submit_button {
+    @include btn-text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 129px;
+    height: 42px;
+
+    text-transform: capitalize;
+
+    background: $gray_light;
+    color: #000000;
+    border-radius: 5px;
+    border: 1px solid #333B41;
+    cursor: pointer;
+
+    &:hover {
+        color: $green;
+        border: 1px solid $green;
+    }
+
+    &:active {
+        color: $rad;
+        border: 1px solid $rad;
+    }
+
+}
+
+.amount_input {
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    &::placeholder {
+        font-family: 'Roboto';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 140%;
+
+        color: #929699;
+    }
+
+    // &:ca {
+    //     background-image: url("#{$base-url}/icons/dollar_green.svg");
+    //     background: #FFFFFF;
+    //     border: 1px solid $green;
+    // }
+
+    position: relative;
+
+    width: 268px;
+    height: 54px;
+    padding-left: 9px;
+
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+
+    background: #333B4100;
+    border: 2px solid #929699;
+    border-radius: 2px;
+    background-image: url("#{$base-url}/icons/dollar_grey.svg");
+    background-repeat: no-repeat;
+    background-position: 247px 15px;
+    color: #929699;
+
+    &:focus {
+        outline: none;
+        border: 2px solid $green;
+        background: #FFFFFF00;
+        background-image: url("#{$base-url}/icons/dollar_green.svg");
+        background-repeat: no-repeat;
+        background-position: 247px 15px;
+        color: $green;
+
+        &::placeholder {
+            color: $green;
+        }
+    }
+
+    &:invalid{
+        outline: none;
+        border: 2px solid $rad;
+        background: #FFFFFF00;
+        background-image: url("#{$base-url}/icons/dollar_red.svg");
+        background-repeat: no-repeat;
+        background-position: 247px 15px;
+        color: $rad;
+
+        &::placeholder {
+            color: $rad;
+        }
+    }
+}

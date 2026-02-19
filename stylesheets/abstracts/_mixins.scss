@@ -1,0 +1,126 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass mixins.
+// -----------------------------------------------------------------------------
+
+/// Event wrapper
+/// @author Harry Roberts
+/// @param {Bool} $self [false] - Whether or not to include current selector
+/// @link https://twitter.com/csswizardry/status/478938530342006784 Original tweet from Harry Roberts
+@mixin on-event($self: false) {
+  @if $self {
+
+    &,
+    &:hover,
+    &:active,
+    &:focus,
+    &:focus-within {
+      @content;
+    }
+  }
+
+  @else {
+
+    &:hover,
+    &:active,
+    &:focus,
+    &:focus-within {
+      @content;
+    }
+  }
+}
+
+/// Make a context based selector a little more friendly
+/// @author Kitty Giraudel
+/// @param {String} $context
+@mixin when-inside($context) {
+  #{$context} & {
+    @content;
+  }
+}
+
+@mixin h1-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 114px;
+    weight: 700;
+  }
+  line-height: 80%;
+}
+
+@mixin h2-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 48px;
+    weight: 400;
+  }
+  line-height: 120%;
+}
+
+@mixin h3-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 36px;
+    weight: 400;
+  }
+  line-height: 130%;
+}
+
+@mixin btn-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 16px;
+    weight: 500;
+  }
+  line-height: 140%;
+}
+
+@mixin body-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 16px;
+    weight: 400;
+  }
+  line-height: 140%;
+}
+
+@mixin subtitle-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 24px;
+    weight: 400;
+  }
+  line-height: 120%;
+}
+
+@mixin smallParagraph-text {
+  font: {
+    family: "Roboto", sans-serif;
+    size: 15px;
+    weight: 300;
+  }
+  line-height: 120%;
+}
+
+@mixin mobile {
+  @media (min-width: #{$mobile}) and (max-width: calc(#{$tablet} - 1px)) {
+      @content;
+  }
+}
+
+@mixin tablet {
+  @media (min-width: #{$tablet}) and (max-width: calc(#{$small-desktop} - 1px)) {
+      @content;
+  }
+}
+
+@mixin small-desktop {
+  @media (min-width: #{$small-desktop}) and (max-width: calc(#{$desktop} - 1px)) {
+      @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: #{$desktop}) {
+      @content;
+  }
+}

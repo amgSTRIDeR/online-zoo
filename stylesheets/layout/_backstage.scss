@@ -1,0 +1,168 @@
+.backstage {
+    position: relative;
+    height: 723px;
+
+    overflow: hidden;
+
+    @include small-desktop {
+        height: calc(9.000vw + 579.00px);
+    }
+
+    @include tablet {
+        height: calc(44.861vw + 220.39px);
+    }
+
+    @include mobile {
+        height: calc(-8.125vw + 558.00px);
+    }
+}
+
+.backstage_flower {
+    position: absolute;
+
+    width: 293px;
+    height: 605px;
+
+    background-image: url("#{$base-url}/images/flower_foto1.png");
+    background-repeat: no-repeat;
+
+    @media (min-width: 1600px) {
+        top: 11px;
+        right: -90px;
+    }
+
+    @media (min-width: 550px) and (max-width: 640px) {
+        right: calc(56.667vw - 461.67px);
+    }
+
+    @media (min-width: 320px) and (max-width: 549px) {
+        right: calc(-34.061vw + 37.00px);
+    }
+
+    @include small-desktop {
+        right: calc(33.500vw - 624.00px);
+    }
+
+    @include tablet {
+        top: calc(4.722vw - 36.22px);
+        right: calc(-52.778vw + 238.78px);
+
+        width: calc(17.222vw + 120.78px);
+        height: calc(35.833vw + 246.67px);
+
+        background-image: url("#{$base-url}/images/flower_foto1_tablet.png");
+    }
+
+    @include mobile {
+        top: calc(-13.438vw + 80.00px);
+        // right: calc(-8.438vw - 45.00px);
+        width: calc(39.375vw - 21.00px);
+        height: calc(79.375vw - 32.00px);
+        background-size: contain;
+    }
+}
+
+.backstage__content {
+    display: flex;
+    justify-content: space-between;
+
+    @media (min-width: 1600px) {
+        margin-top: 140px;
+        margin-bottom: 176px;
+    }
+
+    @include small-desktop {
+        margin-top: calc(5.167vw + 57.33px);
+    }
+
+    @include tablet {}
+
+    @include mobile {}
+}
+
+.backstage__content_img {
+
+    background-size: cover;
+
+    @media (min-width: 1600px) {
+        width: 609px;
+
+        background-image: url("#{$base-url}/images/bamboo-cap.png");
+    }
+
+    @include small-desktop {
+        width: calc(25.667vw + 198.33px);
+
+        background-image: url("#{$base-url}/images/bamboo-cap_small_desktop.png");
+    }
+
+    @include tablet {
+        display: none;
+    }
+
+    @include mobile {
+        display: none;
+    }
+}
+
+.backstage__content_text {
+    @media (min-width: 1600px) {
+        margin-top: 0px;
+        margin-bottom: -3.5px;
+        width: 465px;
+    }
+
+    @include small-desktop {
+        margin-top: calc(1.500vw - 24.00px);
+        margin-bottom: calc(1.417vw - 26.17px);
+        width: calc(1.833vw + 435.67px);
+    }
+
+    @include tablet {
+        margin-top: 60px;
+        margin-bottom: 0px;
+        width: calc(137.500vw - 395.00px);
+    }
+
+    @include mobile {
+        margin-top: calc(-13.750vw + 148.00px);
+        margin-bottom: 0px;
+        width: calc(59.063vw + 107.00px);
+    }
+}
+
+.backstage_header {
+    margin-bottom: 22px;
+
+    @include tablet {
+        margin-left: 4px;
+    }
+
+    @include mobile {
+        margin-bottom: calc(3.438vw + 0.00px);
+
+        font-size: calc(7.500vw + 0.00px);
+    }
+}
+
+.backstage__content_text p:first-of-type {
+    line-height: 130%;
+}
+
+
+.backstage__content_text>h3 {
+    margin-top: 54px;
+    margin-bottom: 33px;
+
+    @include tablet {
+        margin-top: calc(6.944vw - 15.44px);
+        margin-bottom: calc(3.889vw - 5.89px);
+        margin-left: 4px;
+    }
+
+    @include mobile {
+        margin-top: calc(2.813vw + 11.00px);
+        margin-bottom: calc(3.125vw - 1.00px);
+        margin-left: 4px;
+    }
+}
